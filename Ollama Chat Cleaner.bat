@@ -8,7 +8,7 @@ set "LAST_BACKUP="
 :MENU
 cls
 echo ============================================
-echo   Ollama Chat History Cleaner
+echo   Ollama Chat Cleaner
 echo ============================================
 echo [1] Backup files first, then delete (No restart)
 echo [2] Delete immediately (no backup)
