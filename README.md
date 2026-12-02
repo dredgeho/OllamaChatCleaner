@@ -1,4 +1,4 @@
-# Ollama Chat History Cleaner
+# Ollama Chat Cleaner
 
 A Windows batch script to safely back up, delete, and restore your local Ollama Desktop and CLI chat history without touching your downloaded AI models.
 
