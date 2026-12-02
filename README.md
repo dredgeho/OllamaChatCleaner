@@ -51,6 +51,6 @@ Script Configuration:
 
 ## How to Use
 
-1. Save the batch script as `ollama_history_cleaner.bat`.
-2. Double-click `ollama_history_cleaner.bat` to launch the menu.
+1. Save the batch script as `OllamaChatCleaner.bat`.
+2. Double-click `OllamaChatCleaner.bat` to launch the menu.
 3. Press a number key (`1` through `8`) to run an option.
