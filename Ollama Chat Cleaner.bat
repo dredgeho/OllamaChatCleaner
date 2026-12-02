@@ -1,12 +1,14 @@
 @echo off
 setlocal EnableDelayedExpansion
+set "CONFIG_FILE=%~dp0ollama_cleaner.cfg"
 set "BASE_BACKUP_DIR=%USERPROFILE%\Desktop"
+if exist "%CONFIG_FILE%" set /p "BASE_BACKUP_DIR="<"%CONFIG_FILE%"
 set "LAST_BACKUP="
 
 :MENU
 cls
 echo ============================================
-echo   Ollama Chat Cleaner
+echo   Ollama Chat History Cleaner
 echo ============================================
 echo [1] Backup files first, then delete (No restart)
 echo [2] Delete immediately (no backup)
@@ -41,6 +43,7 @@ if defined NEW_DIR (
 )
 if defined NEW_DIR (
     set "BASE_BACKUP_DIR=%NEW_DIR%"
+    >"%CONFIG_FILE%" echo(!BASE_BACKUP_DIR!
 )
 goto :MENU
 
